@@ -1,0 +1,46 @@
+{
+  "name": "Corpsekraken",
+  "manufacturer": "Corpsesoniq",
+  "version": "1.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Ckrk",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Corpsekraken",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Gain"
+    },
+    {
+      "parameter": 8,
+      "label": "Arms"
+    },
+    {
+      "parameter": 11,
+      "label": "Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 2,
+      "label": "Corrode"
+    },
+    {
+      "parameter": 9,
+      "label": "Reso"
+    },
+    {
+      "parameter": 10,
+      "label": "Brine"
+    }
+  ],
+  "file32": "VST/corpsekraken-arm32.so",
+  "file64": "VST/corpsekraken-arm64.so",
+  "description": "corpse/KRAKEN: eldritch decay and distortion. A starved fuzz and up to eight writhing feedback delays, in either order.",
+  "author": "Corpsesoniq",
+  "url": "",
+  "license": "MIT"
+}

@@ -1,0 +1,46 @@
+{
+  "pages": [
+    {
+      "name": "CORPSE",
+      "controls": [
+        "Gain",
+        "Corrosion",
+        "Decay",
+        "Volume"
+      ]
+    },
+    {
+      "name": "EQ",
+      "controls": [
+        "Low",
+        "Mid",
+        "High",
+        "Voicing"
+      ]
+    },
+    {
+      "name": "KRAKEN",
+      "controls": [
+        "Depth",
+        "Tentacles",
+        "Resonance",
+        "Brine"
+      ]
+    },
+    {
+      "name": "SEA",
+      "controls": [
+        "Mix",
+        "Submerge",
+        "Mode",
+        "Clip"
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff141a1c",
+    "accent": "ff3fa86a",
+    "text": "ffe6e8ea",
+    "muted": "ff6a6f74"
+  }
+}
